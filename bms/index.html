@@ -1,0 +1,1726 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Documentation : Déploiement et Sécurisation de l'Infrastructure Réseau BMS - Documentations et cours BTS SIO Loris-R</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="green">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#documentation-deploiement-et-securisation-de-linfrastructure-reseau-bms" class="md-skip">
+          Aller au contenu
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href=".." title="Documentations et cours BTS SIO Loris-R" class="md-header__button md-logo" aria-label="Documentations et cours BTS SIO Loris-R" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentations et cours BTS SIO Loris-R
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Documentation : Déploiement et Sécurisation de l'Infrastructure Réseau BMS
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="green"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Rechercher" placeholder="Rechercher" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Recherche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Effacer" aria-label="Effacer" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialisation de la recherche
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Loris-Kuj0/doc-sio" title="Aller au dépôt" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Loris-Kuj0/doc-sio
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Documentations et cours BTS SIO Loris-R" class="md-nav__button md-logo" aria-label="Documentations et cours BTS SIO Loris-R" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Documentations et cours BTS SIO Loris-R
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Loris-Kuj0/doc-sio" title="Aller au dépôt" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Loris-Kuj0/doc-sio
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accueil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B2 (SISR)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    B2 (SISR)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../InstallationGLPI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation GLPI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UtilisationGLPI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Utilisation GLPI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Sauvegarde/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sauvegardes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../da/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accès à distance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B1 (Dev)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    B1 (Dev)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../InstallationMYT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation My Tiny Todo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B3 (Cybersécurité)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    B3 (Cybersécurité)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b3-cyber/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À venir
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stages
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Stages
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stage Première Année
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stage Deuxième Année
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linux
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Linux
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linux/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À venir
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Bash/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bash
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Windows
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Windows
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../windows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À venir
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topologie-reseau-et-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topologie réseau et architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topologie réseau et architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#plan-dadressage-ip-et-inventaire-des-machines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plan d'adressage IP et inventaire des machines
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-lexique-et-concepts-fondamentaux-de-linfrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Lexique et concepts fondamentaux de l'infrastructure
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-mise-en-place-du-socle-reseau-et-active-directory-missions-1-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Mise en place du socle réseau et Active Directory (Missions 1 &amp; 2)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Mise en place du socle réseau et Active Directory (Missions 1 &amp; 2)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-configuration-initiale-du-pare-feu-pfsense-bms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Configuration initiale du pare-feu pfSense-BMS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-deploiement-du-controleur-de-domaine-serveurdombms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Déploiement du contrôleur de domaine ServeurDomBMS
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="B. Déploiement du contrôleur de domaine ServeurDomBMS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configuration-du-dhcp-du-dns-et-deploiement-de-limprimante-par-gpo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configuration du DHCP, du DNS et déploiement de l'imprimante par GPO
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-integration-de-serveurficbms-et-de-pc1-au-domaine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Intégration de ServeurFicBMS et de PC1 au domaine
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-gestion-des-utilisateurs-droits-ntfs-et-gpo-mission-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Gestion des utilisateurs, droits NTFS et GPO (Mission 3)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Gestion des utilisateurs, droits NTFS et GPO (Mission 3)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-creation-des-groupes-de-securite-et-des-utilisateurs-initiaux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Création des groupes de sécurité et des utilisateurs initiaux
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-securisation-des-partages-smb-et-permissions-ntfs-serveurficbms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Sécurisation des partages SMB et permissions NTFS (ServeurFicBMS)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-deploiement-logiciel-et-mappage-automatique-des-lecteurs-par-gpo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Déploiement logiciel et mappage automatique des lecteurs par GPO
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-supervision-reseau-et-applicative-avec-nagios-4-mission-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Supervision réseau et applicative avec Nagios 4 (Mission 4)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Supervision réseau et applicative avec Nagios 4 (Mission 4)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-installation-de-nagios-4-sur-serveurnagiosbms-debian-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Installation de Nagios 4 sur ServeurNagiosBMS (Debian 13)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-deploiement-de-lagent-snmp-sur-le-parc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Déploiement de l'agent SNMP sur le parc
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-configuration-de-la-supervision-dans-monreseaucfg" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Configuration de la supervision dans monReseau.cfg
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-deploiement-de-la-base-de-donnees-et-du-serveur-web-en-dmz-mission-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Déploiement de la base de données et du serveur Web en DMZ (Mission 6)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Déploiement de la base de données et du serveur Web en DMZ (Mission 6)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-installation-de-mysql-sur-serveurbdbms-192168102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Installation de MySQL sur ServeurBDBMS (192.168.10.2)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-configuration-diis-php-72-et-de-lapplication-bmsmvc-sur-serveurwebdmz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Configuration d'IIS, PHP 7.2 et de l'application bmsMVC sur ServeurWebDMZ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-resolution-des-incidents-rencontres-lors-de-la-mise-en-service-web-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Résolution des incidents rencontrés lors de la mise en service Web (Troubleshooting)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-finalisation-cloisonnement-pare-feunat-et-agences-ad-missions-7-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Finalisation : Cloisonnement pare-feu/NAT et Agences AD (Missions 7 &amp; 5)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Finalisation : Cloisonnement pare-feu/NAT et Agences AD (Missions 7 &amp; 5)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-politique-complete-de-filtrage-et-nat-sur-pfsense-bms-mission-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Politique complète de filtrage et NAT sur pfSense-BMS (Mission 7)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-structuration-des-agences-et-automatisation-des-nouveaux-comptes-mission-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Structuration des agences et automatisation des nouveaux comptes (Mission 5)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="documentation-deploiement-et-securisation-de-linfrastructure-reseau-bms">Documentation : Déploiement et Sécurisation de l'Infrastructure Réseau BMS<a class="headerlink" href="#documentation-deploiement-et-securisation-de-linfrastructure-reseau-bms" title="Permanent link">&para;</a></h1>
+<p><strong>Auteur :</strong> Loris.R<br />
+<strong>Module :</strong> BTS SIO 2 - SISR<br />
+<strong>Sujet :</strong> Conception, déploiement et sécurisation d'une infrastructure réseau d'entreprise multi-VLAN sous Proxmox (pfSense, Active Directory Windows Server 2025, Partages NTFS, Supervision Nagios 4, Base de données MySQL et Serveur Web IIS/PHP en DMZ)</p>
+<hr />
+<div class="admonition abstract">
+<p class="admonition-title">Notes</p>
+<p>Ce guide documente la mise en œuvre complète de l'infrastructure informatique de la société <strong>BMS</strong> sur hyperviseur <strong>Proxmox VE</strong>. L'architecture repose sur une segmentation réseau par <strong>VLAN</strong> (<code>VLAN 10</code> pour le réseau interne LAN et <code>VLAN 20</code> pour la zone démilitarisée DMZ) orchestrée par un pare-feu <strong>pfSense</strong>. Elle intègre un annuaire <strong>Active Directory (<code>BMS.local</code>)</strong>, un serveur de fichiers sécurisé par des droits <strong>NTFS</strong> granulaires, une plateforme de supervision <strong>Nagios 4 / SNMP</strong>, ainsi qu'une architecture applicative Web 3-tiers (<strong>IIS/PHP</strong> en DMZ interrogeant une base <strong>MySQL</strong> hébergée sur le LAN).</p>
+</div>
+<hr />
+<h2 id="topologie-reseau-et-architecture">Topologie réseau et architecture<a class="headerlink" href="#topologie-reseau-et-architecture" title="Permanent link">&para;</a></h2>
+<p>L'ensemble des machines virtuelles est déployé sur le bridge interne <strong><code>vmbrSISR10</code></strong> (avec étiquetage VLAN 802.1Q) et raccordé au réseau de la salle (<code>wan211</code>) via le pare-feu <strong>pfSense-BMS</strong> :</p>
+<h3 id="plan-dadressage-ip-et-inventaire-des-machines">Plan d'adressage IP et inventaire des machines<a class="headerlink" href="#plan-dadressage-ip-et-inventaire-des-machines" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Machine virtuelle</th>
+<th style="text-align: left;">Rôle / Services</th>
+<th style="text-align: left;">Modèle Proxmox</th>
+<th style="text-align: left;">Interface / VLAN</th>
+<th style="text-align: left;">Adresse IPv4</th>
+<th style="text-align: left;">Passerelle / DNS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>pfSense-BMS</code></strong></td>
+<td style="text-align: left;">Routeur, Pare-feu, NAT</td>
+<td style="text-align: left;"><code>Pfsense-2.8-MODEL</code></td>
+<td style="text-align: left;"><code>em0</code> (<code>wan211</code> - WAN)<br><code>em1</code> (<code>vmbrSISR10</code> - VLAN 10)<br><code>em2</code> (<code>vmbrSISR10</code> - VLAN 20)</td>
+<td style="text-align: left;"><code>192.168.211.210/24</code><br><code>192.168.10.254/24</code><br><code>192.168.20.254/24</code></td>
+<td style="text-align: left;">GW : <code>192.168.211.254</code><br>—<br>—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ServeurDomBMS</code></strong></td>
+<td style="text-align: left;">Contrôleur de domaine (<code>BMS.local</code>), DNS, DHCP, Impression</td>
+<td style="text-align: left;"><code>Windows-Server-2025-MODEL</code></td>
+<td style="text-align: left;"><code>vmbrSISR10</code> (VLAN 10)</td>
+<td style="text-align: left;"><code>192.168.10.1/24</code></td>
+<td style="text-align: left;">GW : <code>192.168.10.254</code><br>DNS : <code>127.0.0.1</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ServeurBDBMS</code></strong></td>
+<td style="text-align: left;">Serveur de base de données MySQL (<code>BMS_frais</code>)</td>
+<td style="text-align: left;"><code>Windows-Server-2025-MODEL</code></td>
+<td style="text-align: left;"><code>vmbrSISR10</code> (VLAN 10)</td>
+<td style="text-align: left;"><code>192.168.10.2/24</code></td>
+<td style="text-align: left;">GW : <code>192.168.10.254</code><br>DNS : <code>192.168.10.1</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ServeurNagiosBMS</code></strong></td>
+<td style="text-align: left;">Serveur de supervision Nagios 4 &amp; SNMP</td>
+<td style="text-align: left;"><code>Debian-13-LXDE-MODEL</code></td>
+<td style="text-align: left;"><code>vmbrSISR10</code> (VLAN 10)</td>
+<td style="text-align: left;"><code>192.168.10.3/24</code></td>
+<td style="text-align: left;">GW : <code>192.168.10.254</code><br>DNS : <code>192.168.10.1</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ServeurFicBMS</code></strong></td>
+<td style="text-align: left;">Serveur de fichiers SMB / NTFS</td>
+<td style="text-align: left;"><code>Windows-Server-2025-MODEL</code></td>
+<td style="text-align: left;"><code>vmbrSISR10</code> (VLAN 10)</td>
+<td style="text-align: left;"><code>192.168.10.4/24</code></td>
+<td style="text-align: left;">GW : <code>192.168.10.254</code><br>DNS : <code>192.168.10.1</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>HPLaserJet5N</code></strong></td>
+<td style="text-align: left;">Imprimante réseau (Réservation DHCP)</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">VLAN 10</td>
+<td style="text-align: left;"><code>192.168.10.50/24</code></td>
+<td style="text-align: left;">MAC : <code>00-11-22-33-44-50</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>PC1</code></strong></td>
+<td style="text-align: left;">Poste client du domaine</td>
+<td style="text-align: left;"><code>Windows-11-MODEL</code></td>
+<td style="text-align: left;"><code>vmbrSISR10</code> (VLAN 10)</td>
+<td style="text-align: left;"><code>192.168.10.10/24</code> <em>(DHCP)</em></td>
+<td style="text-align: left;">GW : <code>192.168.10.254</code><br>DNS : <code>192.168.10.1</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ServeurWebDMZ</code></strong></td>
+<td style="text-align: left;">Serveur Web IIS + PHP 7.2 (<code>bmsMVC</code>) — <em>Hors domaine</em></td>
+<td style="text-align: left;"><code>Windows-Server-2025-MODEL</code></td>
+<td style="text-align: left;"><code>vmbrSISR10</code> (VLAN 20)</td>
+<td style="text-align: left;"><code>192.168.20.1/24</code></td>
+<td style="text-align: left;">GW : <code>192.168.20.254</code><br>DNS : <code>8.8.8.8</code></td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid"><code>graph TD
+    WAN["&lt;b&gt;Réseau Externe Salle R211 (wan211)&lt;/b&gt;&lt;br/&gt;Passerelle : 192.168.211.254&lt;br/&gt;&lt;i&gt;Clients Externes HTTP&lt;/i&gt;"]
+
+    subgraph PFSENSE ["Pare-feu / Routeur pfSense-BMS"]
+        FW_WAN["&lt;b&gt;WAN (em0)&lt;/b&gt;&lt;br/&gt;192.168.211.210/24"]
+        FW_LAN["&lt;b&gt;LAN (em1 - VLAN 10)&lt;/b&gt;&lt;br/&gt;192.168.10.254/24"]
+        FW_DMZ["&lt;b&gt;DMZ (em2 - VLAN 20)&lt;/b&gt;&lt;br/&gt;192.168.20.254/24"]
+        FW_WAN &lt;---&gt; FW_LAN
+        FW_WAN &lt;---&gt; FW_DMZ
+        FW_DMZ &lt;---&gt;|"Flux autorisé : TCP 3306"| FW_LAN
+    end
+
+    WAN &lt;==&gt;|"NAT Port 80 -&gt; 192.168.20.1:80"| FW_WAN
+
+    subgraph DMZ ["Zone Démilitarisée - VLAN 20 (192.168.20.0/24)"]
+        WEB["&lt;b&gt;ServeurWebDMZ (Hors domaine)&lt;/b&gt;&lt;br/&gt;192.168.20.1&lt;br/&gt;&lt;i&gt;Windows Server 2025 / IIS + PHP 7.2 (bmsMVC)&lt;/i&gt;"]
+    end
+
+    subgraph LAN ["Réseau Interne Entreprise - VLAN 10 (192.168.10.0/24)"]
+        DC["&lt;b&gt;ServeurDomBMS&lt;/b&gt;&lt;br/&gt;192.168.10.1&lt;br/&gt;&lt;i&gt;AD DS (BMS.local) / DNS / DHCP / Print&lt;/i&gt;"]
+        DB["&lt;b&gt;ServeurBDBMS&lt;/b&gt;&lt;br/&gt;192.168.10.2&lt;br/&gt;&lt;i&gt;MySQL Server (BMS_frais)&lt;/i&gt;"]
+        NAG["&lt;b&gt;ServeurNagiosBMS&lt;/b&gt;&lt;br/&gt;192.168.10.3&lt;br/&gt;&lt;i&gt;Debian 13 / Nagios 4 + SNMP&lt;/i&gt;"]
+        FIC["&lt;b&gt;ServeurFicBMS&lt;/b&gt;&lt;br/&gt;192.168.10.4&lt;br/&gt;&lt;i&gt;Partages SMB &amp; Droits NTFS&lt;/i&gt;"]
+        PC["&lt;b&gt;PC1 (Windows 11)&lt;/b&gt;&lt;br/&gt;192.168.10.10 (DHCP)&lt;br/&gt;&lt;i&gt;Poste Client&lt;/i&gt;"]
+    end
+
+    FW_DMZ --- WEB
+    FW_LAN --- DC
+    FW_LAN --- DB
+    FW_LAN --- NAG
+    FW_LAN --- FIC
+    FW_LAN --- PC</code></pre>
+<hr />
+<h2 id="1-lexique-et-concepts-fondamentaux-de-linfrastructure">1. Lexique et concepts fondamentaux de l'infrastructure<a class="headerlink" href="#1-lexique-et-concepts-fondamentaux-de-linfrastructure" title="Permanent link">&para;</a></h2>
+<p>Afin de maîtriser les mécanismes mis en place dans ce projet, voici les concepts techniques clés utilisés :</p>
+<ul>
+<li><strong>VLAN (<em>Virtual Local Area Network</em>) :</strong> Segmentation logique de niveau 2 (norme IEEE 802.1Q) permettant d'isoler plusieurs réseaux virtuels sur un même commutateur ou pont virtuel Proxmox (<code>vmbrSISR10</code>). Ici, le <strong>VLAN 10</strong> isole le réseau interne et le <strong>VLAN 20</strong> isole la DMZ.</li>
+<li><strong>DMZ (<em>Demilitarized Zone</em>) :</strong> Sous-réseau tampon hébergeant les services exposés publiquement (le serveur Web <code>ServeurWebDMZ</code>). En cas de compromission du serveur Web depuis Internet, le pare-feu empêche l'attaquant de rebondir librement vers le réseau interne (<code>LAN</code>) et le contrôleur de domaine.</li>
+<li><strong>NAT / Port Forwarding (<em>Transfert de port</em>) :</strong> Mécanisme de traduction d'adresses permettant de rediriger le trafic entrant sur l'adresse IP publique/WAN du pare-feu (<code>192.168.211.210:80</code>) vers un serveur privé hébergé derrière lui (<code>192.168.20.1:80</code>).</li>
+<li><strong>Active Directory (AD DS) :</strong> Service d'annuaire centralisé de Microsoft gérant l'authentification (Kerberos/NTLM), les comptes utilisateurs, les groupes de sécurité, les ordinateurs membres et les stratégies de groupe (<strong>GPO</strong>).</li>
+<li><strong>Partage SMB vs Permissions NTFS :</strong> Sous Windows Server, l'accès réseau à un dossier partagé résulte de la combinaison la plus restrictive entre les <strong>droits de partage SMB</strong> (accès à travers le réseau) et les <strong>listes de contrôle d'accès NTFS (ACL)</strong> appliquées directement sur le système de fichiers.</li>
+<li><strong>CREATOR OWNER (NTFS) :</strong> Identifiant de sécurité spécial Windows permettant d'attribuer dynamiquement des droits (ici <em>Modification</em>) uniquement à l'utilisateur qui a créé un fichier ou un sous-dossier, tout en lui interdisant l'accès aux fichiers créés par ses collègues dans le même répertoire.</li>
+<li><strong>SNMP (<em>Simple Network Management Protocol</em>) :</strong> Protocole de supervision réseau permettant à un collecteur (<strong>Nagios</strong>) d'interroger des équipements distants (<em>agents</em>) via des identifiants d'objets (<strong>OID</strong>) et une chaîne de communauté (<code>public</code>) pour relever l'état du système, l'espace disque ou le débit des cartes réseau.</li>
+<li><strong>FastCGI &amp; PDO (<em>PHP Data Objects</em>) :</strong> <strong>FastCGI</strong> est le protocole d'interface permettant au serveur Web <strong>IIS</strong> d'exécuter l'interpréteur <code>php-cgi.exe</code> de manière performante. <strong>PDO</strong> (<code>php_pdo_mysql.dll</code>) est l'interface d'abstraction orientée objet utilisée par PHP pour dialoguer de manière sécurisée avec le moteur <strong>MySQL</strong>.</li>
+</ul>
+<hr />
+<h2 id="2-mise-en-place-du-socle-reseau-et-active-directory-missions-1-2">2. Mise en place du socle réseau et Active Directory (Missions 1 &amp; 2)<a class="headerlink" href="#2-mise-en-place-du-socle-reseau-et-active-directory-missions-1-2" title="Permanent link">&para;</a></h2>
+<div class="admonition tip">
+<p class="admonition-title">Stratégie de déploiement par clonage complet</p>
+<p>Toutes les machines virtuelles sont générées par <strong>Full Clone</strong> depuis les modèles Proxmox fournis (<code>3032</code>, <code>3027</code>, <code>3029</code>, <code>3024</code>). Sur <code>pfSense-BMS</code>, les adresses MAC des 3 cartes réseau (<code>net0</code> sur <code>wan211</code>, <code>net1</code> sur <code>vmbrSISR10</code> VLAN 10, <code>net2</code> sur <code>vmbrSISR10</code> VLAN 20) sont relevées avant le démarrage pour éviter toute inversion d'interface.</p>
+</div>
+<h3 id="a-configuration-initiale-du-pare-feu-pfsense-bms">A. Configuration initiale du pare-feu <code>pfSense-BMS</code><a class="headerlink" href="#a-configuration-initiale-du-pare-feu-pfsense-bms" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Assignation et adressage en console :</strong></li>
+<li>Option <strong><code>1</code> (<em>Assign Interfaces</em>)</strong> : association de <code>em0</code> au <strong>WAN</strong>, <code>em1</code> au <strong>LAN</strong> et <code>em2</code> à <strong>OPT1</strong>.</li>
+<li>
+<p>Option <strong><code>2</code> (<em>Set interface(s) IP address</em>)</strong> :</p>
+<ul>
+<li><strong>WAN (<code>em0</code>)</strong> : IP statique <code>192.168.211.210/24</code>, passerelle <code>192.168.211.254</code>.</li>
+<li><strong>LAN (<code>em1</code>)</strong> : IP statique <code>192.168.10.254/24</code>, <strong>serveur DHCP désactivé</strong> (délégué à <code>ServeurDomBMS</code>).</li>
+<li><strong>OPT1 (<code>em2</code>)</strong> : activée avec l'IP statique <code>192.168.20.254/24</code>, <strong>serveur DHCP désactivé</strong>.</li>
+</ul>
+</li>
+<li>
+<p><strong>Configuration via l'interface Web (<code>http://192.168.10.254</code>) :</strong></p>
+</li>
+<li><strong>Interfaces → WAN</strong> : décochage de <em>Block private networks and loopback addresses</em> et <em>Block bogon networks</em> afin d'autoriser les communications avec le réseau privé de la salle (<code>192.168.211.0/24</code>).</li>
+<li><strong>Interfaces → OPT1</strong> : renommage de la description en <strong><code>DMZ</code></strong>.</li>
+<li><strong>System → Routing → Gateways</strong> : validation de <code>GW_WAN</code> (<code>192.168.211.254</code>) comme passerelle IPv4 par défaut.</li>
+</ol>
+<p><img alt="Configuration des interfaces WAN, LAN et DMZ sur pfSense-BMS" src="../images/capture_pfsense_interfaces.png" /></p>
+<hr />
+<h3 id="b-deploiement-du-controleur-de-domaine-serveurdombms">B. Déploiement du contrôleur de domaine <code>ServeurDomBMS</code><a class="headerlink" href="#b-deploiement-du-controleur-de-domaine-serveurdombms" title="Permanent link">&para;</a></h3>
+<p>Après la configuration de l'adresse IP fixe (<code>192.168.10.1/24</code>) et le renommage du serveur, les rôles <strong>AD DS</strong>, <strong>DNS</strong>, <strong>DHCP</strong> et <strong>Serveur d'impression</strong> sont installés via PowerShell pour créer la forêt <strong><code>BMS.local</code></strong> :</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c"># 1. Configuration réseau et renommage</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nv">$NetAdapter</span> <span class="p">=</span> <span class="nb">Get-NetAdapter</span> <span class="p">|</span> <span class="nb">Where-Object</span> <span class="p">{</span><span class="nv">$_</span><span class="p">.</span><span class="n">Status</span> <span class="o">-eq</span> <span class="s2">"Up"</span><span class="p">}</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">-First</span> <span class="n">1</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nb">Remove-NetIPAddress</span> <span class="n">-InterfaceIndex</span> <span class="nv">$NetAdapter</span><span class="p">.</span><span class="n">ifIndex</span> <span class="n">-Confirm</span><span class="p">:</span><span class="nv">$false</span> <span class="n">-ErrorAction</span> <span class="n">SilentlyContinue</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">Remove-NetRoute</span> <span class="n">-InterfaceIndex</span> <span class="nv">$NetAdapter</span><span class="p">.</span><span class="n">ifIndex</span> <span class="n">-Confirm</span><span class="p">:</span><span class="nv">$false</span> <span class="n">-ErrorAction</span> <span class="n">SilentlyContinue</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="nb">New-NetIPAddress</span> <span class="n">-InterfaceIndex</span> <span class="nv">$NetAdapter</span><span class="p">.</span><span class="n">ifIndex</span> <span class="n">-IPAddress</span> <span class="s2">"192.168.10.1"</span> <span class="n">-PrefixLength</span> <span class="n">24</span> <span class="n">-DefaultGateway</span> <span class="s2">"192.168.10.254"</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="nb">Set-DnsClientServerAddress</span> <span class="n">-InterfaceIndex</span> <span class="nv">$NetAdapter</span><span class="p">.</span><span class="n">ifIndex</span> <span class="n">-ServerAddresses</span> <span class="p">(</span><span class="s2">"127.0.0.1"</span><span class="p">)</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="nb">Rename-Computer</span> <span class="n">-NewName</span> <span class="s2">"ServeurDomBMS"</span> <span class="n">-Force</span> <span class="n">-Restart</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="c"># 2. Installation des rôles et promotion en Contrôleur de Domaine BMS.local</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="nb">Install-WindowsFeature</span> <span class="n">-Name</span> <span class="n">AD-Domain-Services</span><span class="p">,</span> <span class="n">DNS</span><span class="p">,</span> <span class="n">DHCP</span><span class="p">,</span> <span class="n">Print-Server</span> <span class="n">-IncludeManagementTools</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="nv">$SecPass</span> <span class="p">=</span> <span class="nb">ConvertTo-SecureString</span> <span class="s2">"Windows2025"</span> <span class="n">-AsPlainText</span> <span class="n">-Force</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="nb">Install-ADDSForest</span> <span class="p">`</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    <span class="n">-DomainName</span> <span class="s2">"BMS.local"</span> <span class="p">`</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>    <span class="n">-DomainNetbiosName</span> <span class="s2">"BMS"</span> <span class="p">`</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>    <span class="n">-SafeModeAdministratorPassword</span> <span class="nv">$SecPass</span> <span class="p">`</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>    <span class="n">-InstallDns</span><span class="p">:</span><span class="nv">$true</span> <span class="p">`</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>    <span class="n">-NoRebootOnCompletion</span><span class="p">:</span><span class="nv">$false</span> <span class="p">`</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>    <span class="n">-Force</span><span class="p">:</span><span class="nv">$true</span>
+</code></pre></div>
+<h4 id="configuration-du-dhcp-du-dns-et-deploiement-de-limprimante-par-gpo">Configuration du DHCP, du DNS et déploiement de l'imprimante par GPO<a class="headerlink" href="#configuration-du-dhcp-du-dns-et-deploiement-de-limprimante-par-gpo" title="Permanent link">&para;</a></h4>
+<p>Une fois le serveur redémarré sur le domaine <code>BMS.local</code>, le script suivant configure l'étendue DHCP (<code>192.168.10.10</code> à <code>.100</code>), la réservation de l'imprimante (<code>192.168.10.50</code>), le redirecteur DNS (<code>8.8.8.8</code>), la zone de recherche inverse et la GPO de déploiement de l'imprimante <strong><code>HPLaserJet5N</code></strong> :</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c"># Autorisation DHCP et création de l'étendue LAN-BMS</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nb">Add-DhcpServerInDC</span> <span class="n">-DnsName</span> <span class="s2">"ServeurDomBMS.BMS.local"</span> <span class="n">-IPAddress</span> <span class="s2">"192.168.10.1"</span> <span class="n">-ErrorAction</span> <span class="n">SilentlyContinue</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nb">Add-DhcpServerv4Scope</span> <span class="n">-Name</span> <span class="s2">"LAN-BMS"</span> <span class="n">-StartRange</span> <span class="s2">"192.168.10.10"</span> <span class="n">-EndRange</span> <span class="s2">"192.168.10.100"</span> <span class="n">-SubnetMask</span> <span class="s2">"255.255.255.0"</span> <span class="n">-LeaseDuration</span> <span class="p">(</span><span class="nb">New-TimeSpan</span> <span class="n">-Days</span> <span class="n">8</span><span class="p">)</span> <span class="n">-State</span> <span class="n">Active</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="nb">Set-DhcpServerv4OptionValue</span> <span class="n">-ScopeId</span> <span class="s2">"192.168.10.0"</span> <span class="n">-Router</span> <span class="s2">"192.168.10.254"</span> <span class="n">-DnsServer</span> <span class="s2">"192.168.10.1"</span> <span class="n">-DnsDomain</span> <span class="s2">"BMS.local"</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="nb">Add-DhcpServerv4Reservation</span> <span class="n">-ScopeId</span> <span class="s2">"192.168.10.0"</span> <span class="n">-IPAddress</span> <span class="s2">"192.168.10.50"</span> <span class="n">-ClientId</span> <span class="s2">"00-11-22-33-44-50"</span> <span class="n">-Name</span> <span class="s2">"HPLaserJet5N"</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="c"># Configuration DNS (redirecteur externe + zone inverse)</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="nb">Get-DnsServerForwarder</span> <span class="p">|</span> <span class="nb">Remove-DnsServerForwarder</span> <span class="n">-Force</span> <span class="n">-ErrorAction</span> <span class="n">SilentlyContinue</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="nb">Add-DnsServerForwarder</span> <span class="n">-IPAddress</span> <span class="s2">"8.8.8.8"</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="nb">Add-DnsServerPrimaryZone</span> <span class="n">-NetworkID</span> <span class="s2">"192.168.10.0/24"</span> <span class="n">-ReplicationScope</span> <span class="s2">"Forest"</span> <span class="n">-ErrorAction</span> <span class="n">SilentlyContinue</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="c"># Installation de l'imprimante réseau HPLaserJet5N et liaison GPO</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="nb">Add-PrinterPort</span> <span class="n">-Name</span> <span class="s2">"IP_192.168.10.50"</span> <span class="n">-PrinterHostAddress</span> <span class="s2">"192.168.10.50"</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="nb">Add-PrinterDriver</span> <span class="n">-Name</span> <span class="s2">"Microsoft PCL6 Class Driver"</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="nb">Add-Printer</span> <span class="n">-Name</span> <span class="s2">"HPLaserJet5N"</span> <span class="n">-DriverName</span> <span class="s2">"Microsoft PCL6 Class Driver"</span> <span class="n">-PortName</span> <span class="s2">"IP_192.168.10.50"</span> <span class="n">-Shared</span> <span class="n">-ShareName</span> <span class="s2">"HPLaserJet5N"</span> <span class="n">-Published</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="nb">New-GPO</span> <span class="n">-Name</span> <span class="s2">"GPO-Imprimante-HPLaserJet5N"</span> <span class="p">|</span> <span class="nb">New-GPLink</span> <span class="n">-Target</span> <span class="s2">"DC=BMS,DC=local"</span>
+</code></pre></div>
+<p><em>(L'association de l'objet imprimante à la GPO est finalisée dans la console <strong>Gestion de l'impression → Déployer avec la stratégie de groupe</strong> par ordinateur).</em></p>
+<hr />
+<h3 id="c-integration-de-serveurficbms-et-de-pc1-au-domaine">C. Intégration de <code>ServeurFicBMS</code> et de <code>PC1</code> au domaine<a class="headerlink" href="#c-integration-de-serveurficbms-et-de-pc1-au-domaine" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong><code>ServeurFicBMS</code> (<code>192.168.10.4/24</code>) :</strong> Configuration de l'IP statique, du DNS <code>192.168.10.1</code>, renommage et jonction au domaine <code>BMS.local</code>.</li>
+<li><strong><code>PC1</code> (Windows 11) :</strong> Activation du client DHCP (obtention automatique de <code>192.168.10.10/24</code>), jonction au domaine <code>BMS.local</code> et vérification de la remontée automatique de l'imprimante <code>HPLaserJet5N</code> à l'ouverture de session.</li>
+</ul>
+<p><img alt="Validation de l'étendue DHCP et de la GPO imprimante sur PC1" src="../images/capture_ad_dhcp_imprimante.png" /></p>
+<hr />
+<h2 id="3-gestion-des-utilisateurs-droits-ntfs-et-gpo-mission-3">3. Gestion des utilisateurs, droits NTFS et GPO (Mission 3)<a class="headerlink" href="#3-gestion-des-utilisateurs-droits-ntfs-et-gpo-mission-3" title="Permanent link">&para;</a></h2>
+<h3 id="a-creation-des-groupes-de-securite-et-des-utilisateurs-initiaux">A. Création des groupes de sécurité et des utilisateurs initiaux<a class="headerlink" href="#a-creation-des-groupes-de-securite-et-des-utilisateurs-initiaux" title="Permanent link">&para;</a></h3>
+<p>Sur <strong><code>ServeurDomBMS</code></strong>, deux groupes locaux de domaine (<code>Commerciaux</code> et <code>Juridique</code>) et cinq collaborateurs sont créés avec montage automatique de leur dossier personnel sur le lecteur <strong><code>U:</code></strong> (<code>\\ServeurFicBMS\REPBASES\&lt;login&gt;</code>). Une unité d'organisation <strong><code>PostesClients</code></strong> est également créée pour isoler <code>PC1</code> des serveurs lors du déploiement de logiciels métiers :</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">Import-Module</span> <span class="n">ActiveDirectory</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="c"># Création des groupes de sécurité</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nb">New-ADGroup</span> <span class="n">-Name</span> <span class="s2">"Commerciaux"</span> <span class="n">-GroupCategory</span> <span class="n">Security</span> <span class="n">-GroupScope</span> <span class="n">DomainLocal</span> <span class="n">-Path</span> <span class="s2">"CN=Users,DC=BMS,DC=local"</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="nb">New-ADGroup</span> <span class="n">-Name</span> <span class="s2">"Juridique"</span> <span class="n">-GroupCategory</span> <span class="n">Security</span> <span class="n">-GroupScope</span> <span class="n">DomainLocal</span> <span class="n">-Path</span> <span class="s2">"CN=Users,DC=BMS,DC=local"</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="c"># Création des 5 utilisateurs avec lecteur personnel U:</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="nv">$Mdp</span> <span class="p">=</span> <span class="nb">ConvertTo-SecureString</span> <span class="s2">"Windows2025"</span> <span class="n">-AsPlainText</span> <span class="n">-Force</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="nv">$Utilisateurs</span> <span class="p">=</span> <span class="p">@(</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Charles"</span><span class="p">;</span>  <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"Dupont"</span><span class="p">;</span>    <span class="n">Login</span> <span class="p">=</span> <span class="s2">"cdupont"</span><span class="p">;</span>   <span class="n">Groupe</span> <span class="p">=</span> <span class="s2">"Commerciaux"</span> <span class="p">},</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Albert"</span><span class="p">;</span>   <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"Dubois"</span><span class="p">;</span>    <span class="n">Login</span> <span class="p">=</span> <span class="s2">"adubois"</span><span class="p">;</span>   <span class="n">Groupe</span> <span class="p">=</span> <span class="s2">"Juridique"</span>   <span class="p">},</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Clémence"</span><span class="p">;</span> <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"Rousseau"</span><span class="p">;</span>  <span class="n">Login</span> <span class="p">=</span> <span class="s2">"crousseau"</span><span class="p">;</span> <span class="n">Groupe</span> <span class="p">=</span> <span class="s2">"Commerciaux"</span> <span class="p">},</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Vincent"</span><span class="p">;</span>  <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"Ogier"</span><span class="p">;</span>     <span class="n">Login</span> <span class="p">=</span> <span class="s2">"vogier"</span><span class="p">;</span>    <span class="n">Groupe</span> <span class="p">=</span> <span class="s2">"Juridique"</span>   <span class="p">},</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Louis"</span><span class="p">;</span>    <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"Ravignac"</span><span class="p">;</span>  <span class="n">Login</span> <span class="p">=</span> <span class="s2">"lravignac"</span><span class="p">;</span> <span class="n">Groupe</span> <span class="p">=</span> <span class="nv">$null</span>         <span class="p">}</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="p">)</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="k">foreach</span> <span class="p">(</span><span class="nv">$u</span> <span class="k">in</span> <span class="nv">$Utilisateurs</span><span class="p">)</span> <span class="p">{</span>
+<a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a>    <span class="nb">New-ADUser</span> <span class="n">-Name</span> <span class="s2">"</span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Prenom</span><span class="p">)</span><span class="s2"> </span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Nom</span><span class="p">)</span><span class="s2">"</span> <span class="n">-GivenName</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Prenom</span> <span class="n">-Surname</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Nom</span> <span class="p">`</span>
+<a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a>        <span class="n">-SamAccountName</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Login</span> <span class="n">-UserPrincipalName</span> <span class="s2">"</span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Login</span><span class="p">)</span><span class="s2">@BMS.local"</span> <span class="p">`</span>
+<a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a>        <span class="n">-AccountPassword</span> <span class="nv">$Mdp</span> <span class="n">-PasswordNeverExpires</span> <span class="nv">$true</span> <span class="n">-Enabled</span> <span class="nv">$true</span> <span class="p">`</span>
+<a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a>        <span class="n">-HomeDrive</span> <span class="s2">"U:"</span> <span class="n">-HomeDirectory</span> <span class="s2">"\\ServeurFicBMS\REPBASES\</span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Login</span><span class="p">)</span><span class="s2">"</span>
+<a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a>    <span class="k">if</span> <span class="p">(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Groupe</span><span class="p">)</span> <span class="p">{</span> <span class="nb">Add-ADGroupMember</span> <span class="n">-Identity</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Groupe</span> <span class="n">-Members</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Login</span> <span class="p">}</span>
+<a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a><span class="p">}</span>
+<a id="__codelineno-2-24" name="__codelineno-2-24" href="#__codelineno-2-24"></a>
+<a id="__codelineno-2-25" name="__codelineno-2-25" href="#__codelineno-2-25"></a><span class="c"># Création de l'OU PostesClients et du partage réseau Logiciels</span>
+<a id="__codelineno-2-26" name="__codelineno-2-26" href="#__codelineno-2-26"></a><span class="nb">New-ADOrganizationalUnit</span> <span class="n">-Name</span> <span class="s2">"PostesClients"</span> <span class="n">-Path</span> <span class="s2">"DC=BMS,DC=local"</span> <span class="n">-ProtectedFromAccidentalDeletion</span> <span class="nv">$false</span>
+<a id="__codelineno-2-27" name="__codelineno-2-27" href="#__codelineno-2-27"></a><span class="nb">Get-ADComputer</span> <span class="n">-Identity</span> <span class="s2">"PC1"</span> <span class="p">|</span> <span class="nb">Move-ADObject</span> <span class="n">-TargetPath</span> <span class="s2">"OU=PostesClients,DC=BMS,DC=local"</span>
+<a id="__codelineno-2-28" name="__codelineno-2-28" href="#__codelineno-2-28"></a><span class="nb">New-Item</span> <span class="n">-Path</span> <span class="s2">"C:\Logiciels"</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="n">-Force</span> <span class="p">|</span> <span class="nb">Out-Null</span>
+<a id="__codelineno-2-29" name="__codelineno-2-29" href="#__codelineno-2-29"></a><span class="nb">New-SmbShare</span> <span class="n">-Name</span> <span class="s2">"Logiciels"</span> <span class="n">-Path</span> <span class="s2">"C:\Logiciels"</span> <span class="n">-ReadAccess</span> <span class="s2">"Tout le monde"</span> <span class="n">-FullAccess</span> <span class="s2">"BMS\Administrateurs"</span>
+</code></pre></div>
+<hr />
+<h3 id="b-securisation-des-partages-smb-et-permissions-ntfs-serveurficbms">B. Sécurisation des partages SMB et permissions NTFS (<code>ServeurFicBMS</code>)<a class="headerlink" href="#b-securisation-des-partages-smb-et-permissions-ntfs-serveurficbms" title="Permanent link">&para;</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">Principe du moindre privilège et désactivation de l'héritage</p>
+<p>Pour chaque répertoire racine (<code>C:\REPBASES</code>, <code>C:\DocJuridique</code>, <code>C:\DocCommerciaux</code>), l'héritage NTFS est supprimé (<code>icacls /inheritance:r</code>) afin d'éviter que le groupe générique <em>Utilisateurs</em> ne dispose d'un droit de lecture par défaut.</p>
+</div>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Partage SMB</th>
+<th style="text-align: left;">Chemin local</th>
+<th style="text-align: left;">Règles d'accès NTFS appliquées</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>REPBASES</code></strong></td>
+<td style="text-align: left;"><code>C:\REPBASES\&lt;login&gt;</code></td>
+<td style="text-align: left;">Traversée autorisée sur la racine ; chaque sous-dossier <code>&lt;login&gt;</code> est accessible en <strong>Modification (<code>M</code>)</strong> uniquement par son propriétaire, <code>Administrateurs</code> et <code>SYSTEM</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>DocJuridique</code></strong></td>
+<td style="text-align: left;"><code>C:\DocJuridique</code></td>
+<td style="text-align: left;">Groupe <strong><code>Juridique</code></strong> : <strong>Modification (<code>M</code>)</strong><br>Groupe <strong><code>Commerciaux</code></strong> : <strong>Lecture et exécution (<code>RX</code>)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>DocCommerciaux</code></strong></td>
+<td style="text-align: left;"><code>C:\DocCommerciaux</code></td>
+<td style="text-align: left;">Groupe <strong><code>Juridique</code></strong> : <strong>Modification (<code>M</code>)</strong> sur tout le dossier<br>Groupe <strong><code>Commerciaux</code></strong> : Création de fichiers/dossiers sur la racine + <strong>Modification uniquement sur ses propres fichiers</strong> via <strong><code>CREATOR OWNER:(OI)(CI)(IO)M</code></strong></td>
+</tr>
+</tbody>
+</table>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c"># Extrait de configuration NTFS sur C:\DocCommerciaux (ServeurFicBMS)</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">icacls</span> <span class="s2">"C:\DocCommerciaux"</span> <span class="p">/</span><span class="n">inheritance</span><span class="p">:</span><span class="nb">r</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="n">icacls</span> <span class="s2">"C:\DocCommerciaux"</span> <span class="p">/</span><span class="n">grant</span> <span class="s2">"BUILTIN\Administrateurs:(OI)(CI)F"</span> <span class="p">`</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>                          <span class="p">/</span><span class="n">grant</span> <span class="s2">"NT AUTHORITY\SYSTEM:(OI)(CI)F"</span> <span class="p">`</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>                          <span class="p">/</span><span class="n">grant</span> <span class="s2">"BMS\Juridique:(OI)(CI)M"</span> <span class="p">`</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>                          <span class="p">/</span><span class="n">grant</span> <span class="s2">"BMS\Commerciaux:(RD,WD,AD,X,RA,REA,RC)"</span> <span class="p">`</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>                          <span class="p">/</span><span class="n">grant</span> <span class="s2">"CREATOR OWNER:(OI)(CI)(IO)M"</span>
+</code></pre></div>
+<hr />
+<h3 id="c-deploiement-logiciel-et-mappage-automatique-des-lecteurs-par-gpo">C. Déploiement logiciel et mappage automatique des lecteurs par GPO<a class="headerlink" href="#c-deploiement-logiciel-et-mappage-automatique-des-lecteurs-par-gpo" title="Permanent link">&para;</a></h3>
+<p>Trois stratégies de groupe sont configurées sur <strong><code>ServeurDomBMS</code></strong> :
+1. <strong><code>GPO-Deploiement-7Zip</code></strong> <em>(liée à <code>DC=BMS,DC=local</code>)</em> : déploiement du package <code>.msi</code> de <strong>7-Zip</strong> sur l'ensemble des serveurs et postes clients du domaine.
+2. <strong><code>GPO-Deploiement-GanttProject</code></strong> <em>(liée à <code>OU=PostesClients,DC=BMS,DC=local</code>)</em> : déploiement du package <code>.msi</code> de <strong>GanttProject</strong> uniquement sur les postes utilisateurs (<code>PC1</code>).
+3. <strong><code>GPO-Mappage-Lecteurs</code></strong> <em>(liée à <code>DC=BMS,DC=local</code>)</em> : exécution à l'ouverture de session du lanceur <code>\\ServeurDomBMS\NETLOGON\MapLecteursBMS.bat</code> appelant <code>MapLecteursBMS.ps1</code> avec <code>-ExecutionPolicy Bypass</code> afin de monter automatiquement <strong><code>R:</code></strong> (<code>DocCommerciaux</code>) pour les commerciaux, et <strong><code>R:</code> + <code>S:</code></strong> (<code>DocJuridique</code>) pour le service juridique.</p>
+<p><img alt="Vérification de l'isolation des fichiers et des lecteurs réseaux sous la session cdupont" src="../images/capture_ntfs_lecteurs_reseau.png" /></p>
+<hr />
+<h2 id="4-supervision-reseau-et-applicative-avec-nagios-4-mission-4">4. Supervision réseau et applicative avec Nagios 4 (Mission 4)<a class="headerlink" href="#4-supervision-reseau-et-applicative-avec-nagios-4-mission-4" title="Permanent link">&para;</a></h2>
+<h3 id="a-installation-de-nagios-4-sur-serveurnagiosbms-debian-13">A. Installation de Nagios 4 sur <code>ServeurNagiosBMS</code> (Debian 13)<a class="headerlink" href="#a-installation-de-nagios-4-sur-serveurnagiosbms-debian-13" title="Permanent link">&para;</a></h3>
+<p>Le serveur Debian 13 est configuré avec l'adresse IP statique <strong><code>192.168.10.3/24</code></strong>, les bibliothèques Perl SNMP (<code>libnet-snmp-perl</code>) et le script d'installation <strong><code>InstallNagios4v2.sh</code></strong> (interface Web accessible sur <code>http://192.168.10.3/nagios/</code> avec le compte <code>nagiosadmin</code>).</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1"># Attribution des permissions sur les plugins manubulon et le binaire check_dhcp (socket raw UDP 68)</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>cp<span class="w"> </span>-r<span class="w"> </span>/root/nagios_setup/manubulon<span class="w"> </span>/usr/local/nagios/libexec/
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>chmod<span class="w"> </span>-R<span class="w"> </span><span class="m">755</span><span class="w"> </span>/usr/local/nagios/libexec/manubulon
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>chown<span class="w"> </span>-R<span class="w"> </span>nagios:nagios<span class="w"> </span>/usr/local/nagios/libexec/manubulon
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>chown<span class="w"> </span>root:nagios<span class="w"> </span>/usr/local/nagios/libexec/check_dhcp
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>chmod<span class="w"> </span><span class="m">4750</span><span class="w"> </span>/usr/local/nagios/libexec/check_dhcp
+</code></pre></div>
+<hr />
+<h3 id="b-deploiement-de-lagent-snmp-sur-le-parc">B. Déploiement de l'agent SNMP sur le parc<a class="headerlink" href="#b-deploiement-de-lagent-snmp-sur-le-parc" title="Permanent link">&para;</a></h3>
+<p>Pour permettre les requêtes SNMPv2c en lecture (<code>communauté public</code>) sur le port <strong>UDP 161</strong> :
+- <strong>Windows Server (<code>ServeurDomBMS</code>, <code>ServeurFicBMS</code>) :</strong> Installation de la fonctionnalité <code>SNMP-Service</code>, configuration des communautés <code>public</code>/<code>private</code> dans le registre (<code>HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters</code>) et ouverture du port UDP 161 dans le pare-feu Windows.
+- <strong>Windows 11 (<code>PC1</code>) :</strong> Ajout des fonctionnalités à la demande <code>SNMP.Client~~~~0.0.1.0</code> et <code>WMI-SNMP-Provider.Client~~~~0.0.1.0</code> via <code>Add-WindowsCapability</code>.
+- <strong><code>pfSense-BMS</code> :</strong> Activation du démon SNMP dans <strong>Services → SNMP</strong> avec la communauté <code>public</code>.</p>
+<hr />
+<h3 id="c-configuration-de-la-supervision-dans-monreseaucfg">C. Configuration de la supervision dans <code>monReseau.cfg</code><a class="headerlink" href="#c-configuration-de-la-supervision-dans-monreseaucfg" title="Permanent link">&para;</a></h3>
+<p>Le fichier <code>/usr/local/nagios/etc/objects/monReseau.cfg</code> déclare les hôtes (<code>SERVEURDOMBMS</code>, <code>SERVEURFICBMS</code>, <code>Pfsense</code>, <code>PC1</code>), le groupe <code>ServeursWindows</code> ainsi que les contrôles suivants :
+- <strong>Description système :</strong> interrogation SNMP de l'OID <code>.1.3.6.1.2.1.1.1.0</code> (<code>sysDescr</code>) sur l'ensemble des équipements.
+- <strong>Services d'infrastructure :</strong> vérification active des serveurs <strong>DHCP</strong> (<code>check_dhcp</code>) et <strong>DNS</strong> (<code>check_dns</code>) sur <code>ServeurDomBMS</code>.
+- <strong>Occupation des disques :</strong> contrôle via <code>check_snmp_storage.pl</code> de la partition <code>C:</code> sur les machines Windows et de <code>/</code> sur pfSense (alerte à 85 %, critique à 95 %).
+- <strong>Bande passante temps réel pfSense :</strong> mesure du trafic entrant/sortant sur les interfaces <code>em0|em1|em2</code> via <code>check_snmp_netint.pl -r -k -B -Y</code>.</p>
+<p><img alt="Tableau de bord des services supervisés dans Nagios 4" src="../images/capture_nagios_services.png" /></p>
+<hr />
+<h2 id="5-deploiement-de-la-base-de-donnees-et-du-serveur-web-en-dmz-mission-6">5. Déploiement de la base de données et du serveur Web en DMZ (Mission 6)<a class="headerlink" href="#5-deploiement-de-la-base-de-donnees-et-du-serveur-web-en-dmz-mission-6" title="Permanent link">&para;</a></h2>
+<h3 id="a-installation-de-mysql-sur-serveurbdbms-192168102">A. Installation de MySQL sur <code>ServeurBDBMS</code> (<code>192.168.10.2</code>)<a class="headerlink" href="#a-installation-de-mysql-sur-serveurbdbms-192168102" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Réseau et jonction au domaine :</strong> Attribution de l'IP fixe <code>192.168.10.2/24</code>, ouverture du port entrant <strong>TCP 3306</strong> dans le pare-feu Windows et jonction de <code>ServeurBDBMS</code> au domaine <code>BMS.local</code>.</li>
+<li><strong>Base de données <code>BMS_frais</code> :</strong> Installation de MySQL Server, import des scripts SQL et création du compte applicatif <code>utilisateurweb</code> :</li>
+</ol>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">DATABASE</span><span class="w"> </span><span class="n">BMS_frais</span><span class="p">;</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">USE</span><span class="w"> </span><span class="n">BMS_frais</span><span class="p">;</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="k">SOURCE</span><span class="w"> </span><span class="k">c</span><span class="p">:</span><span class="o">/</span><span class="n">bms_frais_structure</span><span class="p">.</span><span class="k">sql</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="k">SOURCE</span><span class="w"> </span><span class="k">c</span><span class="p">:</span><span class="o">/</span><span class="n">bms_frais_insert_tables_statiques</span><span class="p">.</span><span class="k">sql</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="k">SHOW</span><span class="w"> </span><span class="n">TABLES</span><span class="p">;</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">USER</span><span class="w"> </span><span class="s1">'utilisateurweb'</span><span class="o">@</span><span class="s1">'%'</span><span class="w"> </span><span class="n">IDENTIFIED</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="s1">'secret'</span><span class="p">;</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="k">GRANT</span><span class="w"> </span><span class="k">ALL</span><span class="w"> </span><span class="k">PRIVILEGES</span><span class="w"> </span><span class="k">ON</span><span class="w"> </span><span class="n">BMS_frais</span><span class="p">.</span><span class="o">*</span><span class="w"> </span><span class="k">TO</span><span class="w"> </span><span class="s1">'utilisateurweb'</span><span class="o">@</span><span class="s1">'%'</span><span class="p">;</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="n">FLUSH</span><span class="w"> </span><span class="k">PRIVILEGES</span><span class="p">;</span>
+</code></pre></div>
+<hr />
+<h3 id="b-configuration-diis-php-72-et-de-lapplication-bmsmvc-sur-serveurwebdmz">B. Configuration d'IIS, PHP 7.2 et de l'application <code>bmsMVC</code> sur <code>ServeurWebDMZ</code><a class="headerlink" href="#b-configuration-diis-php-72-et-de-lapplication-bmsmvc-sur-serveurwebdmz" title="Permanent link">&para;</a></h3>
+<p>La machine <strong><code>ServeurWebDMZ</code></strong> est placée dans le <strong>VLAN 20 (<code>192.168.20.1/24</code>)</strong> et volontairement <strong>maintenue hors du domaine <code>BMS.local</code></strong> pour respecter l'isolation de la DMZ.</p>
+<ol>
+<li><strong>Installation d'IIS et PHP :</strong> Installation des rôles <code>Web-Server</code> et <code>Web-CGI</code>, copie de <strong><code>php-7.2.1-nts-Win32-VC15-x64</code></strong> dans <code>C:\Program Files\</code> et déploiement du code source <strong><code>bmsMVC</code></strong> dans <code>C:\inetpub\wwwroot\</code>.</li>
+<li><strong>Ouverture du flux inter-VLAN sur pfSense :</strong> Ajout d'une règle <em>Pass</em> sur l'interface <code>DMZ</code> autorisant uniquement <strong><code>192.168.20.1</code></strong> à joindre <strong><code>192.168.10.2</code></strong> sur le port <strong>TCP <code>3306</code></strong>.</li>
+</ol>
+<hr />
+<h3 id="c-resolution-des-incidents-rencontres-lors-de-la-mise-en-service-web-troubleshooting">C. Résolution des incidents rencontrés lors de la mise en service Web (Troubleshooting)<a class="headerlink" href="#c-resolution-des-incidents-rencontres-lors-de-la-mise-en-service-web-troubleshooting" title="Permanent link">&para;</a></h3>
+<p>Lors des premiers tests d'accès à <code>http://localhost/phpinfo.php</code> et <code>http://localhost/bmsMVC/</code>, trois anomalies techniques ont été diagnostiquées et corrigées :</p>
+<ol>
+<li><strong>Erreur HTTP <code>500.0</code> (<code>Code d'erreur 0xc0000135</code>) — Fermeture inattendue de <code>php-cgi.exe</code> :</strong></li>
+<li><em>Cause :</em> PHP 7.2 compilé avec <code>VC15</code> requiert la bibliothèque système <code>VCRUNTIME140.dll</code>, absente par défaut sur Windows Server 2025.</li>
+<li><em>Résolution :</em> Installation silencieuse de <strong>Microsoft Visual C++ Redistributable x64</strong> (<code>vc_redist.x64.exe</code>).</li>
+<li><strong>Erreur HTTP <code>403.14 - Forbidden</code> sur <code>http://localhost/bmsMVC/</code> :</strong></li>
+<li><em>Cause :</em> IIS bloquait le listage de répertoire et ne possédait pas <code>index.php</code> dans sa liste de documents par défaut.</li>
+<li><em>Résolution :</em> Ajout de <code>index.php</code> via <code>appcmd.exe set config /section:defaultDocument /+"files.[value='index.php']"</code>.</li>
+<li><strong>Erreur fatale PHP <code>PDOException: could not find driver</code> et échec de connexion MySQL :</strong></li>
+<li><em>Cause :</em> Dans <code>php.ini</code>, la directive <code>; extension_dir = "ext"</code> comportait un espace après le point-virgule, empêchant le chargement de <code>php_pdo_mysql.dll</code>. De plus, <code>class.pdobms.inc.php</code> utilisait encore les paramètres locaux par défaut (<code>root</code> sans mot de passe).</li>
+<li><em>Résolution :</em> Activation explicite du chemin d'extensions et des pilotes MySQL dans <code>php.ini</code>, puis mise à jour des paramètres PDO dans <code>C:\inetpub\wwwroot\bmsMVC\include\class.pdobms.inc.php</code> :</li>
+</ol>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="c"># 1. Activation du dossier ext/ et des extensions MySQL dans php.ini</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="nv">$PhpDir</span> <span class="p">=</span> <span class="s2">"C:\Program Files\php-7.2.1-nts-Win32-VC15-x64"</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="nv">$IniPath</span> <span class="p">=</span> <span class="s2">"$PhpDir\php.ini"</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="nv">$PhpIni</span> <span class="p">=</span> <span class="nb">Get-Content</span> <span class="nv">$IniPath</span> <span class="n">-Raw</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="nv">$PhpIni</span> <span class="p">=</span> <span class="nv">$PhpIni</span> <span class="o">-replace</span> <span class="s1">'(?m)^;\s*extension_dir\s*=\s*"ext"'</span><span class="p">,</span> <span class="s2">"extension_dir = </span><span class="se">`"</span><span class="s2">$PhpDir\ext</span><span class="se">`"</span><span class="s2">"</span> <span class="nv">$PhpIni</span> <span class="p">=</span> <span class="nv">$PhpIni</span> <span class="o">-replace</span> <span class="s1">'(?m)^;\s*extension\s*=\s*mysqli'</span><span class="p">,</span> <span class="s1">'extension=mysqli'</span> <span class="nv">$PhpIni</span> <span class="p">=</span> <span class="nv">$PhpIni</span> <span class="o">-replace</span> <span class="s1">'(?m)^;\s*extension\s*=\s*pdo_mysql'</span><span class="p">,</span> <span class="s1">'extension=pdo_mysql'</span> <span class="nb">Set-Content</span> <span class="n">-Path</span> <span class="nv">$IniPath</span> <span class="n">-Value</span> <span class="nv">$PhpIni</span> <span class="n">-Encoding</span> <span class="n">ASCII</span>  <span class="c"># 2. Mise à jour de la chaîne de connexion MySQL dans bmsMVC $PdoFile = "C:\inetpub\wwwroot\bmsMVC\include\class.pdobms.inc.php" $Code = Get-Content $PdoFile -Raw $Code = $Code -replace '\$serveur\s*=\s*[^;]+;', "`$serveur='mysql:host=192.168.10.2';"</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="nv">$Code</span> <span class="p">=</span> <span class="nv">$Code</span> <span class="o">-replace</span> <span class="s1">'\$bdd\s*=\s*[^;]+;'</span><span class="p">,</span> <span class="s2">"</span><span class="se">`$</span><span class="s2">bdd='dbname=BMS_frais';"</span> <span class="nv">$Code</span> <span class="p">=</span> <span class="nv">$Code</span> <span class="o">-replace</span> <span class="s1">'\$user\s*=\s*[^;]+;'</span><span class="p">,</span> <span class="s2">"</span><span class="se">`$</span><span class="s2">user='utilisateurweb';"</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="nv">$Code</span> <span class="p">=</span><span class="nv">$Code</span> <span class="o">-replace</span> <span class="s1">'\$mdp\s*=\s*[^;]+;'</span><span class="p">,</span> <span class="s2">"</span><span class="se">`$</span><span class="s2">mdp='secret';"</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="nb">Set-Content</span> <span class="n">-Path</span> <span class="nv">$PdoFile</span> <span class="n">-Value</span> <span class="nv">$Code</span> <span class="n">-Encoding</span> <span class="k">Default</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="n">iisreset</span>
+</code></pre></div>
+<p><img alt="Validation de l'application bmsMVC et connexion avec le compte visiteur dandre" src="../images/capture_bmsmvc_connexion.png" /></p>
+<hr />
+<h2 id="6-finalisation-cloisonnement-pare-feunat-et-agences-ad-missions-7-5">6. Finalisation : Cloisonnement pare-feu/NAT et Agences AD (Missions 7 &amp; 5)<a class="headerlink" href="#6-finalisation-cloisonnement-pare-feunat-et-agences-ad-missions-7-5" title="Permanent link">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Procédures finales à exécuter</p>
+<p>Une fois la connexion applicative avec le compte <code>dandre</code> (<code>oppg5</code>) validée sur <code>ServeurWebDMZ</code>, les deux dernières étapes ci-dessous clôturent le déploiement de l'infrastructure.</p>
+</div>
+<h3 id="a-politique-complete-de-filtrage-et-nat-sur-pfsense-bms-mission-7">A. Politique complète de filtrage et NAT sur <code>pfSense-BMS</code> (Mission 7)<a class="headerlink" href="#a-politique-complete-de-filtrage-et-nat-sur-pfsense-bms-mission-7" title="Permanent link">&para;</a></h3>
+<p>Les règles sont évaluées <strong>de haut en bas</strong> par pfSense :</p>
+<ol>
+<li><strong>Interface <code>DMZ</code> (<code>Pare-feu → Règles → DMZ</code>) :</strong></li>
+<li><strong>Règle 1 (<code>Pass</code>) :</strong> Protocole <code>TCP</code> | Source : <code>192.168.20.1</code> | Destination : <code>192.168.10.2</code> | Port : <code>3306</code> <em>(Accès Web DMZ → MySQL LAN)</em>.</li>
+<li><strong>Règle 2 (<code>Block</code>) :</strong> Protocole <code>Any</code> | Source : <code>DMZ subnets</code> | Destination : <code>192.168.0.0/16</code> <em>(Interdiction totale de rebondir vers les réseaux privés internes)</em>.</li>
+<li>
+<p><strong>Règle 3 (<code>Pass</code>) :</strong> Protocole <code>Any</code> | Source : <code>DMZ subnets</code> | Destination : <code>Any</code> <em>(Accès sortant vers Internet)</em>.</p>
+</li>
+<li>
+<p><strong>Interface <code>LAN</code> (<code>Pare-feu → Règles → LAN</code>) :</strong></p>
+</li>
+<li><strong>Règle 1 (<code>Anti-lockout</code>) :</strong> Conservation de l'accès d'administration Web vers <code>LAN Address</code> (port 80).</li>
+<li><strong>Règle 2 (<code>Pass</code>) :</strong> Protocole <code>TCP</code> | Source : <code>LAN subnets</code> | Destination : <code>192.168.20.1</code> | Port : <code>80 (HTTP)</code> <em>(Consultation du site Web depuis le LAN)</em>.</li>
+<li><strong>Règle 3 (<code>Block</code>) :</strong> Protocole <code>Any</code> | Source : <code>LAN subnets</code> | Destination : <code>DMZ subnets</code> <em>(Blocage de tout autre flux LAN → DMZ, y compris ICMP/Ping)</em>.</li>
+<li>
+<p><strong>Règle 4 (<code>Pass</code>) :</strong> Protocole <code>Any</code> | Source : <code>LAN subnets</code> | Destination : <code>Any</code> <em>(Accès Internet pour le LAN)</em>.</p>
+</li>
+<li>
+<p><strong>Redirection de port WAN (<code>Pare-feu → NAT → Transfert de port</code>) :</strong></p>
+</li>
+<li><strong>Interface :</strong> <code>WAN</code> | <strong>Protocole :</strong> <code>TCP</code> | <strong>Destination :</strong> <code>WAN address</code> | <strong>Port :</strong> <code>HTTP (80)</code> → <strong>Redirection vers IP :</strong> <code>192.168.20.1</code> (Port <code>80</code>) avec création automatique de la règle de filtrage associée <em>(rend le site accessible depuis l'extérieur via <code>http://192.168.211.210/bmsMVC/</code>)</em>.</li>
+</ol>
+<hr />
+<h3 id="b-structuration-des-agences-et-automatisation-des-nouveaux-comptes-mission-5">B. Structuration des agences et automatisation des nouveaux comptes (Mission 5)<a class="headerlink" href="#b-structuration-des-agences-et-automatisation-des-nouveaux-comptes-mission-5" title="Permanent link">&para;</a></h3>
+<p>Exécution sur <strong><code>ServeurDomBMS</code></strong> pour créer l'unité d'organisation <strong><code>Agences</code></strong> (<code>Annecy</code>, <code>Lyon</code>, <code>Paris</code>), y rattacher les collaborateurs existants et provisionner automatiquement les 4 nouveaux utilisateurs :</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nb">Import-Module</span> <span class="n">ActiveDirectory</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="c"># 1. Création de l'arborescence OU Agences -&gt; Annecy, Lyon, Paris</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="nb">New-ADOrganizationalUnit</span> <span class="n">-Name</span> <span class="s2">"Agences"</span> <span class="n">-Path</span> <span class="s2">"DC=BMS,DC=local"</span> <span class="n">-ProtectedFromAccidentalDeletion</span> <span class="nv">$false</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="k">foreach</span> <span class="p">(</span><span class="nv">$agence</span> <span class="k">in</span> <span class="p">@(</span><span class="s2">"Annecy"</span><span class="p">,</span> <span class="s2">"Lyon"</span><span class="p">,</span> <span class="s2">"Paris"</span><span class="p">))</span> <span class="p">{</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>    <span class="nb">New-ADOrganizationalUnit</span> <span class="n">-Name</span> <span class="nv">$agence</span> <span class="n">-Path</span> <span class="s2">"OU=Agences,DC=BMS,DC=local"</span> <span class="n">-ProtectedFromAccidentalDeletion</span> <span class="nv">$false</span>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="p">}</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="c"># 2. Déplacement des 5 collaborateurs historiques vers l'agence d'Annecy</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="k">foreach</span> <span class="p">(</span><span class="nv">$login</span> <span class="k">in</span> <span class="p">@(</span><span class="s2">"cdupont"</span><span class="p">,</span> <span class="s2">"adubois"</span><span class="p">,</span> <span class="s2">"crousseau"</span><span class="p">,</span> <span class="s2">"vogier"</span><span class="p">,</span> <span class="s2">"lravignac"</span><span class="p">))</span> <span class="p">{</span>
+<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a>    <span class="nb">Get-ADUser</span> <span class="n">-Identity</span> <span class="nv">$login</span> <span class="p">|</span> <span class="nb">Move-ADObject</span> <span class="n">-TargetPath</span> <span class="s2">"OU=Annecy,OU=Agences,DC=BMS,DC=local"</span>
+<a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="p">}</span>
+<a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a>
+<a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="c"># 3. Création automatisée des 4 nouveaux collaborateurs (Lyon et Paris)</span>
+<a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="nv">$Mdp</span> <span class="p">=</span> <span class="nb">ConvertTo-SecureString</span> <span class="s2">"Windows2025"</span> <span class="n">-AsPlainText</span> <span class="n">-Force</span>
+<a id="__codelineno-7-16" name="__codelineno-7-16" href="#__codelineno-7-16"></a><span class="nv">$NouveauxUsers</span> <span class="p">=</span> <span class="p">@(</span>
+<a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Marie"</span><span class="p">;</span>   <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"ANTOINE"</span><span class="p">;</span> <span class="n">Login</span> <span class="p">=</span> <span class="s2">"mantoine"</span><span class="p">;</span> <span class="n">Agence</span> <span class="p">=</span> <span class="s2">"Lyon"</span><span class="p">;</span>  <span class="n">Groupe</span> <span class="p">=</span> <span class="s2">"Commerciaux"</span> <span class="p">},</span>
+<a id="__codelineno-7-18" name="__codelineno-7-18" href="#__codelineno-7-18"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Charlie"</span><span class="p">;</span> <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"Charier"</span><span class="p">;</span> <span class="n">Login</span> <span class="p">=</span> <span class="s2">"ccharier"</span><span class="p">;</span> <span class="n">Agence</span> <span class="p">=</span> <span class="s2">"Paris"</span><span class="p">;</span> <span class="n">Groupe</span> <span class="p">=</span> <span class="s2">"Juridique"</span>   <span class="p">},</span>
+<a id="__codelineno-7-19" name="__codelineno-7-19" href="#__codelineno-7-19"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Thomas"</span><span class="p">;</span>  <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"Carré"</span><span class="p">;</span>   <span class="n">Login</span> <span class="p">=</span> <span class="s2">"tcarre"</span><span class="p">;</span>   <span class="n">Agence</span> <span class="p">=</span> <span class="s2">"Paris"</span><span class="p">;</span> <span class="n">Groupe</span> <span class="p">=</span> <span class="s2">"Commerciaux"</span> <span class="p">},</span>
+<a id="__codelineno-7-20" name="__codelineno-7-20" href="#__codelineno-7-20"></a>    <span class="p">@{</span> <span class="n">Prenom</span> <span class="p">=</span> <span class="s2">"Malika"</span><span class="p">;</span>  <span class="n">Nom</span> <span class="p">=</span> <span class="s2">"Sousa"</span><span class="p">;</span>   <span class="n">Login</span> <span class="p">=</span> <span class="s2">"msousa"</span><span class="p">;</span>   <span class="n">Agence</span> <span class="p">=</span> <span class="s2">"Lyon"</span><span class="p">;</span>  <span class="n">Groupe</span> <span class="p">=</span> <span class="s2">"Juridique"</span>   <span class="p">}</span>
+<a id="__codelineno-7-21" name="__codelineno-7-21" href="#__codelineno-7-21"></a><span class="p">)</span>
+<a id="__codelineno-7-22" name="__codelineno-7-22" href="#__codelineno-7-22"></a>
+<a id="__codelineno-7-23" name="__codelineno-7-23" href="#__codelineno-7-23"></a><span class="k">foreach</span> <span class="p">(</span><span class="nv">$u</span> <span class="k">in</span> <span class="nv">$NouveauxUsers</span><span class="p">)</span> <span class="p">{</span>
+<a id="__codelineno-7-24" name="__codelineno-7-24" href="#__codelineno-7-24"></a>    <span class="nb">New-ADUser</span> <span class="n">-Name</span> <span class="s2">"</span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Prenom</span><span class="p">)</span><span class="s2"> </span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Nom</span><span class="p">)</span><span class="s2">"</span> <span class="n">-GivenName</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Prenom</span> <span class="n">-Surname</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Nom</span> <span class="p">`</span>
+<a id="__codelineno-7-25" name="__codelineno-7-25" href="#__codelineno-7-25"></a>        <span class="n">-SamAccountName</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Login</span> <span class="n">-UserPrincipalName</span> <span class="s2">"</span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Login</span><span class="p">)</span><span class="s2">@BMS.local"</span> <span class="p">`</span>
+<a id="__codelineno-7-26" name="__codelineno-7-26" href="#__codelineno-7-26"></a>        <span class="n">-Path</span> <span class="s2">"OU=</span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Agence</span><span class="p">)</span><span class="s2">,OU=Agences,DC=BMS,DC=local"</span> <span class="p">`</span>
+<a id="__codelineno-7-27" name="__codelineno-7-27" href="#__codelineno-7-27"></a>        <span class="n">-AccountPassword</span> <span class="nv">$Mdp</span> <span class="n">-PasswordNeverExpires</span> <span class="nv">$true</span> <span class="n">-Enabled</span><span class="nv">$true</span> <span class="p">`</span>
+<a id="__codelineno-7-28" name="__codelineno-7-28" href="#__codelineno-7-28"></a>        <span class="n">-HomeDrive</span> <span class="s2">"U:"</span> <span class="n">-HomeDirectory</span> <span class="s2">"\\ServeurFicBMS\REPBASES\</span><span class="p">$(</span><span class="nv">$u</span><span class="p">.</span><span class="n">Login</span><span class="p">)</span><span class="s2">"</span>
+<a id="__codelineno-7-29" name="__codelineno-7-29" href="#__codelineno-7-29"></a>    <span class="nb">Add-ADGroupMember</span> <span class="n">-Identity</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Groupe</span> <span class="n">-Members</span> <span class="nv">$u</span><span class="p">.</span><span class="n">Login</span>
+<a id="__codelineno-7-30" name="__codelineno-7-30" href="#__codelineno-7-30"></a><span class="p">}</span>
+</code></pre></div>
+<p>Sur <strong><code>ServeurFicBMS</code></strong>, leurs répertoires personnels sont créés dans <code>C:\REPBASES</code> avec les mêmes droits NTFS isolés (<code>icacls /inheritance:r</code> + droits en modification exclusifs pour chaque utilisateur).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Retour en haut de la page
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  <div class="md-copyright__highlight">
+    &copy; 2026-2027 - Documentation par Loris.R
+  </div>
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "navigation.tracking", "navigation.top", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
