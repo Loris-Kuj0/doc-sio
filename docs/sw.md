@@ -46,10 +46,10 @@ Conformément au cahier des charges, chaque passerelle correspond à la **plus h
 
 L'équipement est assemblé sur la table de manipulation : le commutateur **Cisco Catalyst 3850-24P** assure l'alimentation **PoE** de la borne **Cisco Aironet 1142N** posée au-dessus, et le routeur **Cisco 2901** est raccordé à la prise murale brassée du réseau de la salle.
 
-![Maquette physique assemblage switch routeur et borne Wi-Fi](../images/1000102203.jpg)
+![Maquette physique assemblage switch routeur et borne Wi-Fi](<../images/IMG_20261127_101939.jpg>)
 *Vue d'ensemble du banc de test : switch L3 Cisco 3850-24P, routeur Cisco 2901 et borne Wi-Fi Cisco AIR-LAP1142N-E-K9.*
 
-![Câblage console et liaisons Ethernet sur le banc de test](../images/1000102231.jpg)
+![Câblage console et liaisons Ethernet sur le banc de test](<../images/IMG_20261127_101959.jpg>)
 *Raccordement des câbles Ethernet droits (VLANs 10, 20, 30, Trunk PoE VLAN 40) et de la liaison série console.*
 
 ### 1.5 Concepts clés mis en œuvre
@@ -73,10 +73,10 @@ lsmod | grep pl2303
 sudo putty
 ```
 
-![Configuration de la session série PuTTY](../images/1000102218.png)
+![Configuration de la session série PuTTY](<../images/Capture d’écran du 2026-11-19 09-55-25.png>)
 *Paramétrage de PuTTY en mode Serial sur `/dev/ttyUSB0` à 9600 bauds.*
 
-![Ouverture du terminal série PuTTY](../images/1000102219.png)
+![Ouverture du terminal série PuTTY](<../images/Capture d’écran du 2026-11-19 09-55-45.png>)
 *Console série active sur `/dev/ttyUSB0` prête à recevoir les entrées clavier.*
 
 ### 2.2 Réinitialisation du Switch L3 (`WS-C3850-24P`)
@@ -89,21 +89,21 @@ Switch_L3# write erase
 Switch_L3# reload
 ```
 
-![Effacement de la NVRAM sur le switch L3](../images/1000102216.png)
+![Effacement de la NVRAM sur le switch L3](<../images/Capture d’écran du 2026-11-19 09-56-49.png>)
 *Exécution de `write erase` pour supprimer le fichier `startup-config` de la NVRAM.*
 
-![Redémarrage du switch L3](../images/1000102220.png)
+![Redémarrage du switch L3](<../images/Capture d’écran du 2026-11-19 09-57-43.png>)
 *Exécution de `reload` déclenchant le redémarrage matériel du stack Catalyst 3850.*
 
 Au redémarrage, l'assistant de configuration initiale (*System Configuration Dialog*) est ignoré en répondant **`no`** afin de configurer l'équipement proprement en ligne de commande :
 
-![Invite de configuration initiale au démarrage du WS-C3850-24P](../images/1000102211.png)
+![Invite de configuration initiale au démarrage du WS-C3850-24P](<../images/Capture d’écran du 2026-11-19 10-17-53.png>)
 *Fin du chargement de l'image IOS sur le WS-C3850-24P et apparition du dialogue initial.*
 
-![Dialogue de configuration initiale](../images/1000102212.png)
+![Dialogue de configuration initiale](<../images/Capture d’écran du 2026-11-19 10-18-05.png>)
 *Affichage des paramètres globaux du dialogue de configuration initiale.*
 
-![Refus de l'assistant initial et renommage du switch](../images/1000102235.png)
+![Refus de l'assistant initial et renommage du switch](<../images/Capture d’écran du 2026-11-19 10-28-38.png>)
 *Réponse `no` à l'assistant initial et définition du nom d'hôte `hostname switch-L3`.*
 
 !!! note "Procédure de réinitialisation matérielle de la borne Cisco AIR-LAP1142N-E-K9"
@@ -120,33 +120,33 @@ Au redémarrage, l'assistant de configuration initiale (*System Configuration Di
 
 Les trois premiers VLANs (`10`, `20`, `30`) sont créés et affectés aux ports physiques `Gi1/0/1` (`PCA`), `Gi1/0/2` (`PCB`) et `Gi1/0/3` (`Routeur0`), puis le routage IP inter-VLAN est activé via `ip routing` :
 
-![Création des VLANs 10, 20 et 30](../images/1000102228.png)
+![Création des VLANs 10, 20 et 30](<../images/Capture d’écran du 2026-11-19 10-34-13.png>)
 *Déclaration des VLANs `10` (`name A`), `20` (`name B`) et `30` (`name C`) sur `switch-L3`.*
 
-![Configuration des ports access et activation d'ip routing](../images/1000102206.png)
+![Configuration des ports access et activation d'ip routing](<../images/Capture d’écran du 2026-11-19 10-40-22.png>)
 *Passage des ports `Gi1/0/1`, `Gi1/0/2` et `Gi1/0/3` en mode `access` et activation de `ip routing`.*
 
 ### 3.2 Interfaces SVI et pools DHCP des clients filaires (`VLAN 10` et `VLAN 20`)
 
 Les interfaces virtuelles `Vlan10`, `Vlan20` et `Vlan30` reçoivent chacune la plus haute adresse IP utilisable de leur sous-réseau (`.254`), et les deux premiers pools DHCP (`poolClientA` et `poolClientB`) sont configurés avec le serveur DNS `8.8.8.8` :
 
-![Configuration de l'interface SVI Vlan10](../images/1000102208.png)
+![Configuration de l'interface SVI Vlan10](<../images/Capture d’écran du 2026-11-19 10-43-06.png>)
 *Attribution de l'adresse passerelle `192.168.10.254/24` sur `interface Vlan10`.*
 
-![Vérification des SVI et création des pools DHCP A et B](../images/1000102209.png)
+![Vérification des SVI et création des pools DHCP A et B](<../images/Capture d’écran du 2026-11-19 10-57-46.png>)
 *Vérification des interfaces `Vlan10`, `Vlan20`, `Vlan30` et création des étendues DHCP `poolClientA` et `poolClientB`.*
 
-![Ajout du serveur DNS 8.8.8.8 aux pools DHCP](../images/1000102223.png)
+![Ajout du serveur DNS 8.8.8.8 aux pools DHCP](<../images/Capture d’écran du 2026-11-19 11-01-56.png>)
 *Ajout de `dns-server 8.8.8.8` dans `poolClientA` et `poolClientB`, suivi de la sauvegarde `copy run start`.*
 
 ### 3.3 Ajout du VLAN 40 (Management Wi-Fi), du pool DHCP D et du port *Trunk*
 
 Pour la seconde partie du TP, le **VLAN 40** (`name D`) est créé avec sa passerelle `192.168.40.254/24` et son étendue DHCP `PoolClientD` (en excluant l'IP statique de la borne `192.168.40.100` et la passerelle `.254`). Le port `Gi1/0/4` relié à la borne Wi-Fi est basculé en mode **Trunk 802.1Q** avec le **VLAN 40 comme VLAN natif**.
 
-![Création du VLAN 40 et de sa passerelle SVI](../images/1000102213.png)
+![Création du VLAN 40 et de sa passerelle SVI](<../images/Capture d’écran du 2026-11-26 11-37-52.png>)
 *Création du `vlan 40` (`name D`) et configuration de `192.168.40.254/24` sur `interface Vlan40`.*
 
-![Configuration du pool DHCP PoolClientD et exclusions IP](../images/1000102229.png)
+![Configuration du pool DHCP PoolClientD et exclusions IP](<../images/Capture d’écran du 2026-11-26 11-45-38.png>)
 *Exclusion de `192.168.40.100` et `192.168.40.254`, création de `PoolClientD` et sauvegarde en NVRAM.*
 
 ### 3.4 Configuration complète sauvegardée (`switch-L3# show running-config`)
@@ -426,52 +426,52 @@ end
 
 ## 5. Configuration de la Borne Wi-Fi autonome (`ap`)
 
-### 5.1 État initial et création des deux SSID (`wifiA` et `wifiB`)
+### 5.1 Création et sécurisation des deux SSID (`wifiA` et `wifiB`)
 
-À l'état initial, l'interface radio `Dot11Radio0` est désactivée (`shutdown`) et ne porte aucun VLAN. Deux SSID sont créés avec authentification **WPA2-PSK** (chiffrement **AES-CCM**, clé partagée **`btssio2026`**) et diffusion multi-SSID (`mbssid guest-mode`), puis rattachés respectivement aux VLANs **10** et **20** :
+Deux SSID sont créés avec authentification **WPA2-PSK** (chiffrement **AES-CCM**, clé partagée **`btssio2026`**, minimum 8 caractères requis) et diffusion multi-SSID (`mbssid guest-mode`), puis rattachés respectivement aux VLANs **10** et **20** :
 
-![État initial des interfaces radio et Ethernet de la borne](../images/1000102227.png)
-*Inspection initiale de `Dot11Radio0` (désactivée) et `GigabitEthernet0` avant configuration.*
+![Création du SSID wifiB associé au VLAN 20](<../images/Capture d’écran du 2026-11-26 11-23-05.png>)
+*Configuration de `dot11 ssid wifiB` rattaché au `vlan 20` avec WPA2 version 2, clé `btssio2026` et `mbssid guest-mode`.*
 
-![Création du SSID wifiA et définition de la clé WPA2](../images/1000102214.png)
-*Création de `dot11 ssid wifiA` avec la clé WPA2-PSK `btssio2026` (minimum 8 caractères requis).*
-
-![Création du SSID wifiB associé au VLAN 20](../images/1000102225.png)
-*Configuration de `dot11 ssid wifiB` rattaché au `vlan 20` avec WPA2 version 2 et `mbssid guest-mode`.*
+![Sauvegarde NVRAM et définition de la clé WPA2 sur wifiA](<../images/Capture d’écran du 2026-11-26 11-29-41.png>)
+*Sauvegarde de la configuration (`do copy run start`) et définition de la clé WPA2-PSK `btssio2026` sur `dot11 ssid wifiA`.*
 
 ### 5.2 Configuration de l'interface radio `Dot11Radio0` et des sous-interfaces 802.1Q
 
-Sur l'interface `Dot11Radio0`, le mode `mbssid` et le chiffrement `aes-ccm` pour les VLANs 10 et 20 sont activés, le canal est réglé en sélection automatique moins encombrée (`2412 2437 2462`), et l'interface est démarrée (`no shutdown`). Chaque sous-interface filaire (`GigabitEthernet0.10`, `GigabitEthernet0.20`) et radio (`Dot11Radio0.10`, `Dot11Radio0.20`) est ensuite encapsulée en **802.1Q** et associée à son **`bridge-group`** (`10` ou `20`) :
+Sur l'interface `Dot11Radio0`, le mode `mbssid` et le chiffrement `aes-ccm` pour les VLANs 10 et 20 sont activés, le canal est réglé en sélection automatique moins encombrée (`1 6 11`), et l'interface est démarrée (`no shutdown`). Chaque sous-interface filaire (`GigabitEthernet0.10`, `GigabitEthernet0.20`) et radio (`Dot11Radio0.10`, `Dot11Radio0.20`) est ensuite encapsulée en **802.1Q** et associée à son **`bridge-group`** (`10` ou `20`) :
 
-![Configuration du chiffrement AES-CCM et mode MBSSID sur Dot11Radio0](../images/1000102205.png)
+![Configuration du chiffrement AES-CCM et mode MBSSID sur Dot11Radio0](<../images/Capture d’écran du 2026-11-26 11-09-35.png>)
 *Activation de `mbssid` et `encryption vlan 10 mode cipher aes-ccm` sur `Dot11Radio0`.*
 
-![Activation de l'interface radio Dot11Radio0](../images/1000102233.png)
-*Association des SSID, choix du canal (`1 6 11`) et activation via `no shutdown` sur `Dot11Radio0`.*
+![Activation de l'interface radio Dot11Radio0](<../images/Capture d’écran du 2026-11-26 11-10-22.png>)
+*Association du SSID `wifiA`, choix du canal (`1 6 11`) et activation via `no shutdown` sur `Dot11Radio0`.*
 
-![Association du bridge-group 10 sur la sous-interface](../images/1000102215.png)
+![Association du bridge-group 10 sur la sous-interface](<../images/Capture d’écran du 2026-11-26 11-12-53.png>)
 *Liaison de la sous-interface du VLAN 10 au `bridge-group 10`.*
 
-![Configuration de l'encapsulation dot1Q 20](../images/1000102222.png)
+![Configuration de l'encapsulation dot1Q 20](<../images/Capture d’écran du 2026-11-26 11-27-55.png>)
 *Configuration de `encapsulation dot1Q 20` sur la sous-interface dédiée au VLAN 20.*
 
 ### 5.3 Vérification de la configuration complète de la borne (`ap# show running-config`)
 
 Les différentes sections de la configuration active de la borne confirment l'adresse IP de management **`192.168.40.100/24`** sur **`interface BVI1`** (VLAN natif 40) et le routage des groupes de pontage `1`, `10` et `20` :
 
-![Vérification des SSID wifiA et wifiB dans la running-config](../images/1000102217.png)
+![Vérification des SSID wifiA et wifiB dans la running-config](<../images/Capture d’écran du 2026-11-26 11-30-20.png>)
 *Affichage des blocs `dot11 ssid wifiA` (VLAN 10) et `dot11 ssid wifiB` (VLAN 20) dans la configuration active.*
 
-![Vérification de bridge irb et Dot11Radio0](../images/1000102230.png)
+![Vérification de bridge irb et Dot11Radio0](<../images/Capture d’écran du 2026-11-26 11-30-26.png>)
 *Activation de `bridge irb` et paramètres radio de `Dot11Radio0` (chiffrement AES-CCM, SSIDs, canaux).*
 
-![Vérification des sous-interfaces radio Dot11Radio0.10 et Dot11Radio0.20](../images/1000102207.png)
+![Vérification des sous-interfaces radio Dot11Radio0.10 et Dot11Radio0.20](<../images/Capture d’écran du 2026-11-26 11-30-31.png>)
 *Sous-interfaces radio `Dot11Radio0.10` (`bridge-group 10`) et `Dot11Radio0.20` (`bridge-group 20`).*
 
-![Vérification des sous-interfaces Ethernet et de l'interface BVI1](../images/1000102204.png)
+![Vérification de Dot11Radio1 et GigabitEthernet0](<../images/Capture d’écran du 2026-11-26 11-30-36.png>)
+*Interface radio 5 GHz `Dot11Radio1` (`shutdown`) et interface filaire `GigabitEthernet0` (`bridge-group 1`).*
+
+![Vérification des sous-interfaces Ethernet et de l'interface BVI1](<../images/Capture d’écran du 2026-11-26 11-30-40.png>)
 *Sous-interfaces `GigabitEthernet0.10` / `0.20` et adresse de management `192.168.40.100` sur `interface BVI1`.*
 
-![Vérification de la passerelle par défaut et des bridges IP](../images/1000102234.png)
+![Vérification de la passerelle par défaut et des bridges IP](<../images/Capture d’écran du 2026-11-26 11-30-45.png>)
 *Définition de `ip default-gateway 192.168.40.254` et activation de `bridge 10 route ip` / `bridge 20 route ip`.*
 
 ```cisco
@@ -661,10 +661,10 @@ end
 
 Le poste client **`sio@R211B01`** raccordé sur le VLAN 20 récupère automatiquement par DHCP l'adresse **`192.168.20.1/24`** (avec passerelle `192.168.20.254` et DNS `8.8.8.8`). Depuis ce poste, un test `ping` vers le poste **`PCA` (`192.168.10.1`)** situé dans le VLAN 10 aboutit avec **0 % de perte de paquets** (`rtt avg = 0.436 ms`), validant le routage inter-VLAN sur `switch-L3`.
 
-![Vérification de l'adresse IP DHCP obtenue sur le poste client](../images/1000102221.png)
+![Vérification de l'adresse IP DHCP obtenue sur le poste client](<../images/Capture d’écran du 2026-11-19 11-08-36.png>)
 *Commande `ip a` sur `sio@R211B01` confirmant l'attribution dynamique de `192.168.20.1/24` sur `enp2s0`.*
 
-![Validation du ping inter-VLAN entre 192.168.20.1 et 192.168.10.1](../images/1000102232.png)
+![Validation du ping inter-VLAN entre 192.168.20.1 et 192.168.10.1](<../images/Capture d’écran du 2026-11-19 11-12-58.png>)
 *Test `ping 192.168.10.1` réussi depuis `192.168.20.1` (0 % de perte), confirmant le routage inter-VLAN.*
 
 ### 6.2 Tableau récapitulatif de validation
@@ -672,9 +672,8 @@ Le poste client **`sio@R211B01`** raccordé sur le VLAN 20 récupère automatiqu
 | Test effectué | Source | Destination | Résultat attendu | Preuve / Statut |
 | :--- | :--- | :--- | :--- | :--- |
 | **Attribution IP DHCP VLAN 10** | `PCA` (`Gi1/0/1`) | `switch-L3` (`poolClientA`) | Bail `192.168.10.1/24` + DNS `8.8.8.8` | **Validé** (`ping` reçu sur `192.168.10.1`) |
-| **Attribution IP DHCP VLAN 20** | `PCB` (`sio@R211B01`) | `switch-L3` (`poolClientB`) | Bail `192.168.20.1/24` + DNS `8.8.8.8` | **Validé** (`1000102221.png`) |
-| **Routage Inter-VLAN** | `192.168.20.1` (VLAN 20) | `192.168.10.1` (VLAN 10) | Ping ICMP réussi (0 % perte) | **Validé** (`1000102232.png`) |
-| **Administration borne Wi-Fi** | `switch-L3` / `PCB` | `192.168.40.100` (`ap BVI1`) | Ping et accès HTTP/Console via VLAN natif 40 | **Validé** (`1000102204.png`) |
-| **Connexion Wi-Fi multi-SSID** | Clients sans fil | SSID `wifiA` / `wifiB` | Auth WPA2-PSK (`btssio2026`) + IP VLAN 10 / 20 | **Validé** (`1000102217.png`, `1000102230.png`) |
+| **Attribution IP DHCP VLAN 20** | `PCB` (`sio@R211B01`) | `switch-L3` (`poolClientB`) | Bail `192.168.20.1/24` + DNS `8.8.8.8` | **Validé** (`Capture d’écran du 2026-11-19 11-08-36.png`) |
+| **Routage Inter-VLAN** | `192.168.20.1` (VLAN 20) | `192.168.10.1` (VLAN 10) | Ping ICMP réussi (0 % perte) | **Validé** (`Capture d’écran du 2026-11-19 11-12-58.png`) |
+| **Administration borne Wi-Fi** | `switch-L3` / `PCB` | `192.168.40.100` (`ap BVI1`) | Ping et accès HTTP/Console via VLAN natif 40 | **Validé** (`Capture d’écran du 2026-11-26 11-30-40.png`) |
+| **Connexion Wi-Fi multi-SSID** | Clients sans fil | SSID `wifiA` / `wifiB` | Auth WPA2-PSK (`btssio2026`) + IP VLAN 10 / 20 | **Validé** (`Capture d’écran du 2026-11-26 11-30-20.png`) |
 | **Sortie Internet & NAT Overload** | Postes VLAN 10 & 20 | `8.8.8.8` (via `192.168.211.175`) | Translation PAT active sur `Routeur0` | **Validé** (Log `Routeur0`) |
-````[cite: 41, 42, 43, 44, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81]
