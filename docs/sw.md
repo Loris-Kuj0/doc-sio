@@ -35,7 +35,7 @@ Le schéma ci-dessous reflète fidèlement les configurations réelles sauvegard
 ```mermaid
 graph TD
     Internet((Internet)) --- R1[Router1 - Lycée<br/>192.168.211.254/24]
-    R1 -.-|Réseau Lycée 192.168.211.0/24<br/>Prise murale brassée| R0[Routeur0 - Cisco 2901/K9<br/>Gi0/1: 192.168.211.175/24 - NAT Outside<br/>Gi0/0: 192.168.30.253/24 - NAT Inside<br/>GW défaut: 192.168.211.254]
+    R1 -.-|Réseau Lycée 192.168.211.0/24<br/>| R0[Routeur0 - Cisco 2901/K9<br/>Gi0/1: 192.168.211.175/24 - NAT Outside<br/>Gi0/0: 192.168.30.253/24 - NAT Inside<br/>GW défaut: 192.168.211.254]
     R0 ---|Gi0/0 ↔ Gi1/0/3<br/>Access VLAN 30 - 192.168.30.0/24| SW[switch-L3 - Cisco WS-C3850-24P PoE+<br/>ip routing + DHCP DNS: 8.8.8.8<br/>Vlan10: 192.168.10.254/24<br/>Vlan20: 192.168.20.254/24<br/>Vlan30: 192.168.30.254/24<br/>Vlan40: 192.168.40.254/24<br/>GW défaut: 192.168.30.253]
     SW ---|Gi1/0/1 - Access VLAN 10<br/>poolClientA| PCA[PCA - Filaire DHCP<br/>192.168.10.1/24<br/>GW: 192.168.10.254]
     SW ---|Gi1/0/2 - Access VLAN 20<br/>poolClientB| PCB[PCB - Filaire DHCP<br/>192.168.20.1/24 - sio@R211B01<br/>GW: 192.168.20.254]
@@ -69,10 +69,6 @@ Le commutateur noir **Cisco Catalyst 3850-24P** est posé sur le routeur gris **
 Avant de configurer les équipements, le pilote de l'adaptateur USB-Série Prolific (`pl2303`) est chargé puis vérifié sous Ubuntu, et une session série PuTTY est ouverte sur **`/dev/ttyUSB0` à 9600 bauds** (8 bits de données, 1 bit d'arrêt, aucune parité) :
 
 ```bash
-# Charger le pilote du câble console USB-Série PL2303
-sudo modprobe pl2303
-# Vérifier que le module est bien chargé dans le noyau
-lsmod | grep pl2303
 # Lancer PuTTY avec les droits d'accès au port série /dev/ttyUSB0
 sudo putty
 ```
