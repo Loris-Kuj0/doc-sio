@@ -8,7 +8,7 @@
         * **Switch L3 PoE+ :** Cisco Catalyst `WS-C3850-24P` (IOS XE 15.2) — `switch-L3`
         * **Routeur d'accès :** Cisco `2901/K9` (IOS 15.1) — `Routeur0`
         * **Borne Wi-Fi autonome :** Cisco Aironet `AIR-LAP1142N-E-K9` (IOS 15.3 autonome, alimentée en PoE) — `ap`
-    * **Prérequis logiciels & pilote console (Ubuntu) :** PuTTY, mémento Cisco et pilote USB-Série Prolific `pl2303`
+    
 
 ---
 
